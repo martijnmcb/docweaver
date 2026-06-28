@@ -1,0 +1,17 @@
+site_name: DocWeaver
+site_description: Convert document collections into interconnected Markdown knowledge bases.
+theme:
+  name: material
+
+nav:
+  - Home: README.md
+  - Vision: VISION.md
+  - PRD: PRD.md
+  - Architecture: ARCHITECTURE.md
+  - Technical Spec: TECHNICAL_SPEC.md
+  - Plugin API: PLUGIN_API.md
+  - Config Reference: CONFIG_REFERENCE.md
+  - File Format: FILE_FORMAT.md
+  - Roadmap: ROADMAP.md
+  - Contributing: CONTRIBUTING.md
+  - Changelog: CHANGELOG.md

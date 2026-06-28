@@ -1,0 +1,52 @@
+source: ./source-documents
+output: ./knowledge-base
+
+formats:
+  - docx
+  - pdf
+  - txt
+  - md
+
+incremental: true
+strict: false
+
+ignore:
+  - "~$*"
+  - "*.tmp"
+  - ".git"
+
+media:
+  strategy: central
+  folder: media
+
+processors:
+  cleaner: true
+  metadata: true
+  aliases: true
+  links: true
+  backlinks: true
+
+links:
+  enabled: true
+  style: markdown
+  max_links_per_target_per_document: 1
+  case_sensitive: false
+
+backlinks:
+  enabled: true
+  heading: "Verwijzingen vanuit andere documenten"
+  managed_section: true
+
+index:
+  folder: _index
+  documents: documents.json
+  backlinks: backlinks.json
+  graph: graph.json
+
+cache:
+  folder: .docweaver-cache
+  enabled: true
+
+logging:
+  folder: logs
+  level: INFO

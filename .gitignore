@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# DocWeaver local output
+.docweaver-cache/
+logs/
+knowledge-base/
+source-documents/
+
+# OS
+.DS_Store
+Thumbs.db
